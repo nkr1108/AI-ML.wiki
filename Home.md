@@ -2,7 +2,7 @@ Welcome to the AI-ML wiki!
 
 This page contains all the work I have created while learning AI and ML with Great Learning. 
 
-Project 1 - Executed preliminary data analysis by exploring the dataset and coming up with some basic observations about the data. Build customer profile to help capitalize based on it. Also, extract actionable insights that drive the sales of the business. Topics covered are Pandas, NumPy, Visualization Techniques, Exploratory Data Analysis
+# Cardio Good Fitness - Project 1 - Executed preliminary data analysis by exploring the dataset and coming up with some basic observations about the data. Build customer profile to help capitalize based on it. Also, extract actionable insights that drive the sales of the business. Topics covered are Pandas, NumPy, Visualization Techniques, Exploratory Data Analysis
 
 Project 2 - Using the Cars4U dataset, came up with a pricing model that can effectively predict the price of used cars and can help the business in devising profitable strategies using differential pricing. Topics covered are Exploratory Data Analysis, Linear Regression, Business insights and recommendations
 
