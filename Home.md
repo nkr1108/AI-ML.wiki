@@ -22,4 +22,4 @@ To predict if a customer will leave the credit card services or not and the reas
 ## Project 6 - AllLife Bank Customer Segmentation
 To identify different segments in the existing customer, based on their spending patterns as well as past interaction with the bank, using clustering algorithms, and provide recommendations to the bank on how to better market to and service these customers. Topics covered are: Exploratory Data Analysis, K-Means Clustering, Hierarchical Clustering
 
-### Upcoming projects - Neural Networks, Computer Vision, Natural Language Processing
+## Upcoming projects - Neural Networks, Computer Vision, Natural Language Processing
