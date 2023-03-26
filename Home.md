@@ -19,4 +19,5 @@ The "Visit with us" travel company dataset is used to analyze the customers' inf
 ## Project 5 - Credit card churn prediction - Feature Selection, Model Selection and Tuning
 To predict if a customer will leave the credit card services or not and the reason behind it. Topics covered are: Cross Validation, Regularization, Pipelines and Hyperparameter tuning, Up and Down Sampling 
 
-Project 6 - 
+## Project 6 - AllLife Bank Customer Segmentation
+To identify different segments in the existing customer, based on their spending patterns as well as past interaction with the bank, using clustering algorithms, and provide recommendations to the bank on how to better market to and service these customers. Topics covered are: Exploratory Data Analysis, K-Means Clustering, Hierarchical Clustering
